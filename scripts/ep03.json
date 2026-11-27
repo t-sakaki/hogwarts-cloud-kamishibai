@@ -4,7 +4,7 @@
   "characters": {
     "ron": {
       "name": "ロンド・クラウドリー",
-      "voice_id": "j210dv0vWm7fCknyQpbA"
+      "voice_id": "VB7D8zswiztJjyl8LI3a"
     },
     "hermione": {
       "name": "ハーマイオニー・レイテンシー",
@@ -12,7 +12,7 @@
     },
     "snape": {
       "name": "スネイプ教授（SRE）",
-      "voice_id": "Mv8AjrYZCBkdsmDHNwcB"
+      "voice_id": "ok4ERsdqy0XfV8XdOi3U"
     }
   },
   "scenes": [
@@ -24,7 +24,7 @@
         {
           "line_id": "line01",
           "speaker": "ron",
-          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "voice_id": "VB7D8zswiztJjyl8LI3a",
           "text": "朝食の前に読む手紙じゃない……!　『来月からプラン料金、三割改定』だと!?",
           "emotion": "[shocked][alarmed]"
         },
@@ -45,7 +45,7 @@
         {
           "line_id": "line03",
           "speaker": "snape",
-          "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
+          "voice_id": "ok4ERsdqy0XfV8XdOi3U",
           "text": "諸君に告げる。自動更新の呪文は、解除の呪文よりずっと長く書かれている。小字の部分を読め。そこにこそ、魂が売られている。",
           "emotion": "[ominous][measured]"
         }
@@ -66,7 +66,7 @@
         {
           "line_id": "line05",
           "speaker": "ron",
-          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "voice_id": "VB7D8zswiztJjyl8LI3a",
           "text": "現実解って、いちばん味気ないプランの言い方だな……。",
           "emotion": "[glum][deadpan]"
         }
@@ -80,14 +80,14 @@
         {
           "line_id": "line06",
           "speaker": "ron",
-          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "voice_id": "VB7D8zswiztJjyl8LI3a",
           "text": "支払いが弾かれた……。僕のクレジットカード、ブラックリスト入りだ。魔法界と現実界、どっちが残酷かって。",
           "emotion": "[anguished][dramatic]"
         },
         {
           "line_id": "line07",
           "speaker": "snape",
-          "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
+          "voice_id": "ok4ERsdqy0XfV8XdOi3U",
           "text": "両方だ。だが予算アラートを掛けておけば、破産だけは防げる。",
           "emotion": "[cold][practical]"
         }
@@ -108,14 +108,14 @@
         {
           "line_id": "line09",
           "speaker": "ron",
-          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "voice_id": "VB7D8zswiztJjyl8LI3a",
           "text": "承知した。ただし画像生成クレジットの残高は、月一回、僕が独占権を持つってことでな!",
           "emotion": "[cheerful][grinning]"
         },
         {
           "line_id": "line10",
           "speaker": "snape",
-          "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
+          "voice_id": "ok4ERsdqy0XfV8XdOi3U",
           "text": "却下。次回予告、第4話『エンタープライズ契約とSLAの誓い』。お楽しみに。",
           "emotion": "[sternly][announcing]"
         }
