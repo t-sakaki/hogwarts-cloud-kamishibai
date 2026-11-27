@@ -19,7 +19,7 @@ from pathlib import Path
 from mutagen.mp3 import MP3
 
 API_BASE = "https://api.elevenlabs.io/v1"
-MODEL_ID = "eleven_multilingual_v2"
+DEFAULT_MODEL_ID = "eleven_multilingual_v2"
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_SCRIPT = ROOT / "script.json"
 AUDIO_DIR = ROOT / "assets" / "audio"
@@ -35,12 +35,12 @@ def save_script(path: Path, data: dict) -> None:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
-def synthesize(text: str, voice_id: str, api_key: str) -> bytes:
+def synthesize(text: str, voice_id: str, api_key: str, model_id: str = DEFAULT_MODEL_ID) -> bytes:
     """ElevenLabs TTS を呼び出して MP3 バイト列を返す."""
     url = f"{API_BASE}/text-to-speech/{voice_id}"
     payload = json.dumps({
         "text": text,
-        "model_id": MODEL_ID,
+        "model_id": model_id,
     }).encode("utf-8")
     req = urllib.request.Request(
         url,
@@ -67,6 +67,11 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Generate line audio via ElevenLabs")
     parser.add_argument("--script", default=str(DEFAULT_SCRIPT), help="台本JSONのパス")
     parser.add_argument("--force", action="store_true", help="既存音声を上書きする")
+    parser.add_argument(
+        "--model",
+        default=DEFAULT_MODEL_ID,
+        help="ElevenLabs モデルID (感情タグを使う場合は eleven_v3)",
+    )
     args = parser.parse_args()
 
     script_path = Path(args.script).resolve()
@@ -108,7 +113,12 @@ def main() -> int:
     for _scene, line, out_path in pending:
         try:
             print(f"[GEN] {out_path.name} を生成中...")
-            audio = synthesize(line["text"], line["voice_id"], api_key)
+            text = line["text"]
+            emotion = line.get("emotion", "")
+            if emotion:
+                # 感情タグはテキストの先頭に付ける (v3 系モデルで有効)
+                text = f"{emotion} {text}"
+            audio = synthesize(text, line["voice_id"], api_key, args.model)
             out_path.write_bytes(audio)
             line["audio_file"] = str(out_path.relative_to(ROOT)).replace("\\", "/")
             line["duration_sec"] = get_duration(out_path)

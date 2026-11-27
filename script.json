@@ -8,7 +8,7 @@
     },
     "hermione": {
       "name": "ハーマイオニー・レイテンシー",
-      "voice_id": "B8gJV1IhpuegLxdpXFOE"
+      "voice_id": "lhTvHflPVOqgSWyuWQry"
     },
     "snape": {
       "name": "スネイプ教授（SRE）",
@@ -27,7 +27,8 @@
           "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
           "text": "静かにせよ。本日の授業は『トークン節約術』だ。一枚のプロンプトにも、銀行の金貨と同じ重さがあることを学ぶ。",
           "audio_file": "assets/audio/ep01_scene01_line01.mp3",
-          "duration_sec": 11.78
+          "duration_sec": 11.78,
+          "emotion": "[sternly][calm]"
         },
         {
           "line_id": "line02",
@@ -35,7 +36,8 @@
           "voice_id": "j210dv0vWm7fCknyQpbA",
           "text": "先生、また今月のクレジットが溶けました。家族共有のプランなのに、兄たちが夜中に画像を千枚も生成していたんです。",
           "audio_file": "assets/audio/ep01_scene01_line02.mp3",
-          "duration_sec": 9.85
+          "duration_sec": 9.85,
+          "emotion": "[exasperated][whiny]"
         }
       ]
     },
@@ -47,10 +49,11 @@
         {
           "line_id": "line03",
           "speaker": "hermione",
-          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "voice_id": "lhTvHflPVOqgSWyuWQry",
           "text": "ロンド、バカね。同じ質問を十回も投げるからトークンが溶けるのよ。まずはキャッシュを使いなさい。履歴の再送は無駄の始まりだわ。",
           "audio_file": "assets/audio/ep01_scene02_line03.mp3",
-          "duration_sec": 16.12
+          "duration_sec": 10.4,
+          "emotion": "[scolding][firm]"
         },
         {
           "line_id": "line04",
@@ -58,7 +61,8 @@
           "voice_id": "j210dv0vWm7fCknyQpbA",
           "text": "キャッシュ？　魔法の壺か何かか？　僕たち家計が火をつけられそうなんだ、助けてくれ。",
           "audio_file": "assets/audio/ep01_scene02_line04.mp3",
-          "duration_sec": 6.53
+          "duration_sec": 6.53,
+          "emotion": "[panicked][pleading]"
         }
       ]
     },
@@ -70,10 +74,11 @@
         {
           "line_id": "line05",
           "speaker": "hermione",
-          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "voice_id": "lhTvHflPVOqgSWyuWQry",
           "text": "見て。入力トークンは安いのに、出力トークンは十倍の金貨なの。長文を気ままに書かせるのが一番のお金溶かしなのよ。",
           "audio_file": "assets/audio/ep01_scene03_line05.mp3",
-          "duration_sec": 12.8
+          "duration_sec": 8.54,
+          "emotion": "[matter_of_fact][sharp]"
         }
       ]
     },
@@ -88,7 +93,8 @@
           "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
           "text": "ポッター的な諸君。max_tokens を四千に設定したまま寝るな。朝起きたら鴉紙幣が千枚、灰になっている。",
           "audio_file": "assets/audio/ep01_scene04_line06.mp3",
-          "duration_sec": 9.87
+          "duration_sec": 9.87,
+          "emotion": "[cold][ominous]"
         },
         {
           "line_id": "line07",
@@ -96,7 +102,8 @@
           "voice_id": "j210dv0vWm7fCknyQpbA",
           "text": "わ、わかりました……。でも先生、うちの請求書の『杖代』って科目、なんですか？",
           "audio_file": "assets/audio/ep01_scene04_line07.mp3",
-          "duration_sec": 7.18
+          "duration_sec": 7.18,
+          "emotion": "[nervous][sheepish]"
         }
       ]
     },
@@ -111,15 +118,17 @@
           "voice_id": "j210dv0vWm7fCknyQpbA",
           "text": "見てくれよハーマイオニー。この『キャッシュ有効期限』ってやつ、五分で消えるんだ。魔法界でいちばん儚いのは生き別れの母じゃなくてセッションだよ。",
           "audio_file": "assets/audio/ep01_scene05_line08.mp3",
-          "duration_sec": 10.87
+          "duration_sec": 10.87,
+          "emotion": "[whiny][dramatic]"
         },
         {
           "line_id": "line09",
           "speaker": "hermione",
-          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "voice_id": "lhTvHflPVOqgSWyuWQry",
           "text": "だから夜中の無駄遣いが止まらないのよ。明日、寮長権限で全員のレート制限をかけ直すわ。",
           "audio_file": "assets/audio/ep01_scene05_line09.mp3",
-          "duration_sec": 11.28
+          "duration_sec": 11.28,
+          "emotion": "[resolute][firm]"
         }
       ]
     },
@@ -131,10 +140,11 @@
         {
           "line_id": "line10",
           "speaker": "hermione",
-          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "voice_id": "lhTvHflPVOqgSWyuWQry",
           "text": "これで今月は四割の節約。プロンプトの書き方ひとつで、錬金術より稼げるというわけ。",
           "audio_file": "assets/audio/ep01_scene06_line10.mp3",
-          "duration_sec": 14.24
+          "duration_sec": 6.45,
+          "emotion": "[satisfied][proud]"
         },
         {
           "line_id": "line11",
@@ -142,7 +152,8 @@
           "voice_id": "j210dv0vWm7fCknyQpbA",
           "text": "へへっ。次はその節約術で、僕の分の画像生成クレジットも賄ってくれよな。",
           "audio_file": "assets/audio/ep01_scene06_line11.mp3",
-          "duration_sec": 6.5
+          "duration_sec": 6.5,
+          "emotion": "[cheerful][grinning]"
         }
       ]
     }

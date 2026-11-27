@@ -2,9 +2,18 @@
   "episode": "ep03",
   "title": "第3話「サブスクリプション値上げと新規約の通知」",
   "characters": {
-    "ron": { "name": "ロンド・クラウドリー", "voice_id": "j210dv0vWm7fCknyQpbA" },
-    "hermione": { "name": "ハーマイオニー・レイテンシー", "voice_id": "B8gJV1IhpuegLxdpXFOE" },
-    "snape": { "name": "スネイプ教授（SRE）", "voice_id": "Mv8AjrYZCBkdsmDHNwcB" }
+    "ron": {
+      "name": "ロンド・クラウドリー",
+      "voice_id": "j210dv0vWm7fCknyQpbA"
+    },
+    "hermione": {
+      "name": "ハーマイオニー・レイテンシー",
+      "voice_id": "lhTvHflPVOqgSWyuWQry"
+    },
+    "snape": {
+      "name": "スネイプ教授（SRE）",
+      "voice_id": "Mv8AjrYZCBkdsmDHNwcB"
+    }
   },
   "scenes": [
     {
@@ -16,13 +25,15 @@
           "line_id": "line01",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "朝食の前に読む手紙じゃない……!　『来月からプラン料金、三割改定』だと!?"
+          "text": "朝食の前に読む手紙じゃない……!　『来月からプラン料金、三割改定』だと!?",
+          "emotion": "[shocked][alarmed]"
         },
         {
           "line_id": "line02",
           "speaker": "hermione",
-          "voice_id": "B8gJV1IhpuegLxdpXFOE",
-          "text": "落ち着いて。利用規約の第7条3項に、通知の三十日前なら解約できるって書いてあるわ。"
+          "voice_id": "lhTvHflPVOqgSWyuWQry",
+          "text": "落ち着いて。利用規約の第7条3項に、通知の三十日前なら解約できるって書いてあるわ。",
+          "emotion": "[calm][reassuring]"
         }
       ]
     },
@@ -35,7 +46,8 @@
           "line_id": "line03",
           "speaker": "snape",
           "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
-          "text": "諸君に告げる。自動更新の呪文は、解除の呪文よりずっと長く書かれている。小字の部分を読め。そこにこそ、魂が売られている。"
+          "text": "諸君に告げる。自動更新の呪文は、解除の呪文よりずっと長く書かれている。小字の部分を読め。そこにこそ、魂が売られている。",
+          "emotion": "[ominous][measured]"
         }
       ]
     },
@@ -47,14 +59,16 @@
         {
           "line_id": "line04",
           "speaker": "hermione",
-          "voice_id": "B8gJV1IhpuegLxdpXFOE",
-          "text": "比較するのよ、ロンド。エンタープライズは金貨十億、フリーティアは壊れかけ……。中間の『チームプラン』が現実解だわ。"
+          "voice_id": "lhTvHflPVOqgSWyuWQry",
+          "text": "比較するのよ、ロンド。エンタープライズは金貨十億、フリーティアは壊れかけ……。中間の『チームプラン』が現実解だわ。",
+          "emotion": "[analytical][practical]"
         },
         {
           "line_id": "line05",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "現実解って、いちばん味気ないプランの言い方だな……。"
+          "text": "現実解って、いちばん味気ないプランの言い方だな……。",
+          "emotion": "[glum][deadpan]"
         }
       ]
     },
@@ -67,13 +81,15 @@
           "line_id": "line06",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "支払いが弾かれた……。僕のクレジットカード、ブラックリスト入りだ。魔法界と現実界、どっちが残酷かって。"
+          "text": "支払いが弾かれた……。僕のクレジットカード、ブラックリスト入りだ。魔法界と現実界、どっちが残酷かって。",
+          "emotion": "[anguished][dramatic]"
         },
         {
           "line_id": "line07",
           "speaker": "snape",
           "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
-          "text": "両方だ。だが予算アラートを掛けておけば、破産だけは防げる。"
+          "text": "両方だ。だが予算アラートを掛けておけば、破産だけは防げる。",
+          "emotion": "[cold][practical]"
         }
       ]
     },
@@ -85,20 +101,23 @@
         {
           "line_id": "line08",
           "speaker": "hermione",
-          "voice_id": "B8gJV1IhpuegLxdpXFOE",
-          "text": "私たちで協定を結ぶわ。『使った分だけ、使う前に確認する』。それがクラウド時代の賢者の約束。"
+          "voice_id": "lhTvHflPVOqgSWyuWQry",
+          "text": "私たちで協定を結ぶわ。『使った分だけ、使う前に確認する』。それがクラウド時代の賢者の約束。",
+          "emotion": "[warm][resolute]"
         },
         {
           "line_id": "line09",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "承知した。ただし画像生成クレジットの残高は、月一回、僕が独占権を持つってことでな!"
+          "text": "承知した。ただし画像生成クレジットの残高は、月一回、僕が独占権を持つってことでな!",
+          "emotion": "[cheerful][grinning]"
         },
         {
           "line_id": "line10",
           "speaker": "snape",
           "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
-          "text": "却下。次回予告、第4話『エンタープライズ契約とSLAの誓い』。お楽しみに。"
+          "text": "却下。次回予告、第4話『エンタープライズ契約とSLAの誓い』。お楽しみに。",
+          "emotion": "[sternly][announcing]"
         }
       ]
     }

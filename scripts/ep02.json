@@ -2,9 +2,18 @@
   "episode": "ep02",
   "title": "第2話「レート制限の密室」",
   "characters": {
-    "ron": { "name": "ロンド・クラウドリー", "voice_id": "j210dv0vWm7fCknyQpbA" },
-    "hermione": { "name": "ハーマイオニー・レイテンシー", "voice_id": "B8gJV1IhpuegLxdpXFOE" },
-    "snape": { "name": "スネイプ教授（SRE）", "voice_id": "Mv8AjrYZCBkdsmDHNwcB" }
+    "ron": {
+      "name": "ロンド・クラウドリー",
+      "voice_id": "j210dv0vWm7fCknyQpbA"
+    },
+    "hermione": {
+      "name": "ハーマイオニー・レイテンシー",
+      "voice_id": "lhTvHflPVOqgSWyuWQry"
+    },
+    "snape": {
+      "name": "スネイプ教授（SRE）",
+      "voice_id": "Mv8AjrYZCBkdsmDHNwcB"
+    }
   },
   "scenes": [
     {
@@ -16,13 +25,15 @@
           "line_id": "line01",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "開かない……!　また『429』だ。密室の呪文かよ。鍵はどこだ、鍵は!"
+          "text": "開かない……!　また『429』だ。密室の呪文かよ。鍵はどこだ、鍵は!",
+          "emotion": "[panicked][straining]"
         },
         {
           "line_id": "line02",
           "speaker": "snape",
           "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
-          "text": "鍵ではない。お前が一分間に六十回、同じ扉を叩いたからだ。それをレート制限と呼ぶ。"
+          "text": "鍵ではない。お前が一分間に六十回、同じ扉を叩いたからだ。それをレート制限と呼ぶ。",
+          "emotion": "[cold][lecturing]"
         }
       ]
     },
@@ -34,14 +45,16 @@
         {
           "line_id": "line03",
           "speaker": "hermione",
-          "voice_id": "B8gJV1IhpuegLxdpXFOE",
-          "text": "ロンド、聞くのよ。レスポンスの『Retry-After』ヘッダーに従いなさい。サーバーが教えてくれるのを無視して叩くから、呪いが強くなるのよ。"
+          "voice_id": "lhTvHflPVOqgSWyuWQry",
+          "text": "ロンド、聞くのよ。レスポンスの『Retry-After』ヘッダーに従いなさい。サーバーが教えてくれるのを無視して叩くから、呪いが強くなるのよ。",
+          "emotion": "[scolding][firm]"
         },
         {
           "line_id": "line04",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "だって急がないと、寮対抗の生成コンペで優勝できないんだもん!　僕のグリフィン画像が!"
+          "text": "だって急がないと、寮対抗の生成コンペで優勝できないんだもん!　僕のグリフィン画像が!",
+          "emotion": "[frantic][excited]"
         }
       ]
     },
@@ -54,13 +67,15 @@
           "line_id": "line05",
           "speaker": "snape",
           "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
-          "text": "指数バックオフを習え。一度目は一秒、二度目は二秒、四秒、八秒。待つことは敗北ではない。無駄打ちこそが敗北だ。"
+          "text": "指数バックオフを習え。一度目は一秒、二度目は二秒、四秒、八秒。待つことは敗北ではない。無駄打ちこそが敗北だ。",
+          "emotion": "[measured][wise]"
         },
         {
           "line_id": "line06",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "待つのにもトークン……じゃなくて勇気が必要なんですね。"
+          "text": "待つのにもトークン……じゃなくて勇気が必要なんですね。",
+          "emotion": "[sheepish][deadpan]"
         }
       ]
     },
@@ -72,8 +87,9 @@
         {
           "line_id": "line07",
           "speaker": "hermione",
-          "voice_id": "B8gJV1IhpuegLxdpXFOE",
-          "text": "ほら見て。フクロウ全員が同時に飛ぶから窓が詰まるのよ。キューに入れて、順番に飛ばしなさい。並列リクエストは寮の規則違反だわ。"
+          "voice_id": "lhTvHflPVOqgSWyuWQry",
+          "text": "ほら見て。フクロウ全員が同時に飛ぶから窓が詰まるのよ。キューに入れて、順番に飛ばしなさい。並列リクエストは寮の規則違反だわ。",
+          "emotion": "[exasperated][scolding]"
         }
       ]
     },
@@ -86,13 +102,15 @@
           "line_id": "line08",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "開いた!　ステータス『200』だ!　ありがとう、諸君……僕のグリフィンが、ついに生まれる!"
+          "text": "開いた!　ステータス『200』だ!　ありがとう、諸君……僕のグリフィンが、ついに生まれる!",
+          "emotion": "[triumphant][relieved]"
         },
         {
           "line_id": "line09",
           "speaker": "snape",
           "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
-          "text": "喜ぶのはまだ早い。次回の授業は『サブスクリプション改定』だ。心して臨め。"
+          "text": "喜ぶのはまだ早い。次回の授業は『サブスクリプション改定』だ。心して臨め。",
+          "emotion": "[ominous][warning]"
         }
       ]
     }
