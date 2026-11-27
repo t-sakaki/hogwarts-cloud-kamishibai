@@ -2,9 +2,18 @@
   "episode": "ep01",
   "title": "第1話「地下牢のトークン節約術」",
   "characters": {
-    "ron": { "name": "ロンド・クラウドリー", "voice_id": "j210dv0vWm7fCknyQpbA" },
-    "hermione": { "name": "ハーマイオニー・レイテンシー", "voice_id": "B8gJV1IhpuegLxdpXFOE" },
-    "snape": { "name": "スネイプ教授（SRE）", "voice_id": "Mv8AjrYZCBkdsmDHNwcB" }
+    "ron": {
+      "name": "ロンド・クラウドリー",
+      "voice_id": "j210dv0vWm7fCknyQpbA"
+    },
+    "hermione": {
+      "name": "ハーマイオニー・レイテンシー",
+      "voice_id": "B8gJV1IhpuegLxdpXFOE"
+    },
+    "snape": {
+      "name": "スネイプ教授（SRE）",
+      "voice_id": "Mv8AjrYZCBkdsmDHNwcB"
+    }
   },
   "scenes": [
     {
@@ -16,13 +25,17 @@
           "line_id": "line01",
           "speaker": "snape",
           "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
-          "text": "静かにせよ。本日の授業は『トークン節約術』だ。一枚のプロンプトにも、銀行の金貨と同じ重さがあることを学ぶ。"
+          "text": "静かにせよ。本日の授業は『トークン節約術』だ。一枚のプロンプトにも、銀行の金貨と同じ重さがあることを学ぶ。",
+          "audio_file": "assets/audio/ep01_scene01_line01.mp3",
+          "duration_sec": 11.78
         },
         {
           "line_id": "line02",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "先生、また今月のクレジットが溶けました。家族共有のプランなのに、兄たちが夜中に画像を千枚も生成していたんです。"
+          "text": "先生、また今月のクレジットが溶けました。家族共有のプランなのに、兄たちが夜中に画像を千枚も生成していたんです。",
+          "audio_file": "assets/audio/ep01_scene01_line02.mp3",
+          "duration_sec": 9.85
         }
       ]
     },
@@ -35,13 +48,17 @@
           "line_id": "line03",
           "speaker": "hermione",
           "voice_id": "B8gJV1IhpuegLxdpXFOE",
-          "text": "ロンド、バカね。同じ質問を十回も投げるからトークンが溶けるのよ。まずはキャッシュを使いなさい。履歴の再送は無駄の始まりだわ。"
+          "text": "ロンド、バカね。同じ質問を十回も投げるからトークンが溶けるのよ。まずはキャッシュを使いなさい。履歴の再送は無駄の始まりだわ。",
+          "audio_file": "assets/audio/ep01_scene02_line03.mp3",
+          "duration_sec": 16.12
         },
         {
           "line_id": "line04",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "キャッシュ？　魔法の壺か何かか？　僕たち家計が火をつけられそうなんだ、助けてくれ。"
+          "text": "キャッシュ？　魔法の壺か何かか？　僕たち家計が火をつけられそうなんだ、助けてくれ。",
+          "audio_file": "assets/audio/ep01_scene02_line04.mp3",
+          "duration_sec": 6.53
         }
       ]
     },
@@ -54,7 +71,9 @@
           "line_id": "line05",
           "speaker": "hermione",
           "voice_id": "B8gJV1IhpuegLxdpXFOE",
-          "text": "見て。入力トークンは安いのに、出力トークンは十倍の金貨なの。長文を気ままに書かせるのが一番のお金溶かしなのよ。"
+          "text": "見て。入力トークンは安いのに、出力トークンは十倍の金貨なの。長文を気ままに書かせるのが一番のお金溶かしなのよ。",
+          "audio_file": "assets/audio/ep01_scene03_line05.mp3",
+          "duration_sec": 12.8
         }
       ]
     },
@@ -67,13 +86,17 @@
           "line_id": "line06",
           "speaker": "snape",
           "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
-          "text": "ポッター的な諸君。max_tokens を四千に設定したまま寝るな。朝起きたら鴉紙幣が千枚、灰になっている。"
+          "text": "ポッター的な諸君。max_tokens を四千に設定したまま寝るな。朝起きたら鴉紙幣が千枚、灰になっている。",
+          "audio_file": "assets/audio/ep01_scene04_line06.mp3",
+          "duration_sec": 9.87
         },
         {
           "line_id": "line07",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "わ、わかりました……。でも先生、うちの請求書の『杖代』って科目、なんですか？"
+          "text": "わ、わかりました……。でも先生、うちの請求書の『杖代』って科目、なんですか？",
+          "audio_file": "assets/audio/ep01_scene04_line07.mp3",
+          "duration_sec": 7.18
         }
       ]
     },
@@ -86,13 +109,17 @@
           "line_id": "line08",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "見てくれよハーマイオニー。この『キャッシュ有効期限』ってやつ、五分で消えるんだ。魔法界でいちばん儚いのは生き別れの母じゃなくてセッションだよ。"
+          "text": "見てくれよハーマイオニー。この『キャッシュ有効期限』ってやつ、五分で消えるんだ。魔法界でいちばん儚いのは生き別れの母じゃなくてセッションだよ。",
+          "audio_file": "assets/audio/ep01_scene05_line08.mp3",
+          "duration_sec": 10.87
         },
         {
           "line_id": "line09",
           "speaker": "hermione",
           "voice_id": "B8gJV1IhpuegLxdpXFOE",
-          "text": "だから夜中の無駄遣いが止まらないのよ。明日、寮長権限で全員のレート制限をかけ直すわ。"
+          "text": "だから夜中の無駄遣いが止まらないのよ。明日、寮長権限で全員のレート制限をかけ直すわ。",
+          "audio_file": "assets/audio/ep01_scene05_line09.mp3",
+          "duration_sec": 11.28
         }
       ]
     },
@@ -105,13 +132,17 @@
           "line_id": "line10",
           "speaker": "hermione",
           "voice_id": "B8gJV1IhpuegLxdpXFOE",
-          "text": "これで今月は四割の節約。プロンプトの書き方ひとつで、錬金術より稼げるというわけ。"
+          "text": "これで今月は四割の節約。プロンプトの書き方ひとつで、錬金術より稼げるというわけ。",
+          "audio_file": "assets/audio/ep01_scene06_line10.mp3",
+          "duration_sec": 14.24
         },
         {
           "line_id": "line11",
           "speaker": "ron",
           "voice_id": "j210dv0vWm7fCknyQpbA",
-          "text": "へへっ。次はその節約術で、僕の分の画像生成クレジットも賄ってくれよな。"
+          "text": "へへっ。次はその節約術で、僕の分の画像生成クレジットも賄ってくれよな。",
+          "audio_file": "assets/audio/ep01_scene06_line11.mp3",
+          "duration_sec": 6.5
         }
       ]
     }
