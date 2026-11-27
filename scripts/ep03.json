@@ -1,0 +1,106 @@
+{
+  "episode": "ep03",
+  "title": "第3話「サブスクリプション値上げと新規約の通知」",
+  "characters": {
+    "ron": { "name": "ロンド・クラウドリー", "voice_id": "j210dv0vWm7fCknyQpbA" },
+    "hermione": { "name": "ハーマイオニー・レイテンシー", "voice_id": "B8gJV1IhpuegLxdpXFOE" },
+    "snape": { "name": "スネイプ教授（SRE）", "voice_id": "Mv8AjrYZCBkdsmDHNwcB" }
+  },
+  "scenes": [
+    {
+      "scene_id": "scene01",
+      "image_prompt": "1970s retro anime style, widescreen composition. The great hall of a wizard school at breakfast, long wooden tables. A shimmering enchanted parchment floats above the tables, unrolling endlessly, its headline reading 'PLAN PRICE RENEWAL NOTICE +30%'. Students' faces frozen mid-bite, juice glasses trembling. Warm morning light with ominous purple border, film grain, cel animation.",
+      "camera_motion": "zoom_in",
+      "lines": [
+        {
+          "line_id": "line01",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "朝食の前に読む手紙じゃない……!　『来月からプラン料金、三割改定』だと!?"
+        },
+        {
+          "line_id": "line02",
+          "speaker": "hermione",
+          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "text": "落ち着いて。利用規約の第7条3項に、通知の三十日前なら解約できるって書いてあるわ。"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene02",
+      "image_prompt": "1970s retro anime style, widescreen composition. A dim stone office lined with filing cabinets stretching to the ceiling, every drawer overflowing with unrolled scrolls titled 'TERMS OF SERVICE'. A weary wizard in dark robes stamps a scroll labeled 'AUTO-RENEWAL' with a wax seal shaped like a coin. Heavy browns and sepia, film grain, cel animation.",
+      "camera_motion": "pan_right",
+      "lines": [
+        {
+          "line_id": "line03",
+          "speaker": "snape",
+          "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
+          "text": "諸君に告げる。自動更新の呪文は、解除の呪文よりずっと長く書かれている。小字の部分を読め。そこにこそ、魂が売られている。"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene03",
+      "image_prompt": "1970s retro anime style, widescreen composition. Two young wizards at a wooden desk comparing two glowing potion bottles: one labeled 'ENTERPRISE' with a golden price tag showing an alarming number, one labeled 'FREE TIER' cracked and nearly empty. Between them, a tiny quill writing on a scroll 'DOWNGRADE PLAN'. Retro greens and golds, film grain, cel animation.",
+      "camera_motion": "zoom_out",
+      "lines": [
+        {
+          "line_id": "line04",
+          "speaker": "hermione",
+          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "text": "比較するのよ、ロンド。エンタープライズは金貨十億、フリーティアは壊れかけ……。中間の『チームプラン』が現実解だわ。"
+        },
+        {
+          "line_id": "line05",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "現実解って、いちばん味気ないプランの言い方だな……。"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene04",
+      "image_prompt": "1970s retro anime style, widescreen composition. A candle-lit common room at night. Students gathered around a fireplace, above which hangs a giant animated tapestry showing a rising line chart labeled 'USAGE' crossing a dotted line labeled 'BUDGET'. A red-haired boy slumps in an armchair holding a rejected payment galleon. Crimson and deep blue palette, film grain, cel animation.",
+      "camera_motion": "zoom_in",
+      "lines": [
+        {
+          "line_id": "line06",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "支払いが弾かれた……。僕のクレジットカード、ブラックリスト入りだ。魔法界と現実界、どっちが残酷かって。"
+        },
+        {
+          "line_id": "line07",
+          "speaker": "snape",
+          "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
+          "text": "両方だ。だが予算アラートを掛けておけば、破産だけは防げる。"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene05",
+      "image_prompt": "1970s retro anime style, widescreen composition. Sunrise on the castle battlements. The three young wizards stand together facing the horizon, holding a single new scroll jointly signed, its title reading 'FAIR USAGE PACT'. An owl flies toward the sun carrying a copy of the pact. Golden sky, hopeful orchestral mood, film grain, cel animation style.",
+      "camera_motion": "zoom_out",
+      "lines": [
+        {
+          "line_id": "line08",
+          "speaker": "hermione",
+          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "text": "私たちで協定を結ぶわ。『使った分だけ、使う前に確認する』。それがクラウド時代の賢者の約束。"
+        },
+        {
+          "line_id": "line09",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "承知した。ただし画像生成クレジットの残高は、月一回、僕が独占権を持つってことでな!"
+        },
+        {
+          "line_id": "line10",
+          "speaker": "snape",
+          "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
+          "text": "却下。次回予告、第4話『エンタープライズ契約とSLAの誓い』。お楽しみに。"
+        }
+      ]
+    }
+  ]
+}

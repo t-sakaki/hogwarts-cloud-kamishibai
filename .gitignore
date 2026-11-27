@@ -1,0 +1,6 @@
+﻿.env
+.venv/
+__pycache__/
+output/
+assets/audio/*.mp3
+assets/images/*.png

@@ -1,0 +1,100 @@
+{
+  "episode": "ep02",
+  "title": "第2話「レート制限の密室」",
+  "characters": {
+    "ron": { "name": "ロンド・クラウドリー", "voice_id": "j210dv0vWm7fCknyQpbA" },
+    "hermione": { "name": "ハーマイオニー・レイテンシー", "voice_id": "B8gJV1IhpuegLxdpXFOE" },
+    "snape": { "name": "スネイプ教授（SRE）", "voice_id": "Mv8AjrYZCBkdsmDHNwcB" }
+  },
+  "scenes": [
+    {
+      "scene_id": "scene01",
+      "image_prompt": "1970s retro anime style, widescreen composition. A massive iron vault door inside a candle-lit stone corridor, covered in glowing red runes reading '429 TOO MANY REQUESTS'. A boy in school robes presses both hands against the door while red sparks bounce off. Dramatic shadows, teal and crimson palette, film grain, cel animation.",
+      "camera_motion": "zoom_in",
+      "lines": [
+        {
+          "line_id": "line01",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "開かない……!　また『429』だ。密室の呪文かよ。鍵はどこだ、鍵は!"
+        },
+        {
+          "line_id": "line02",
+          "speaker": "snape",
+          "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
+          "text": "鍵ではない。お前が一分間に六十回、同じ扉を叩いたからだ。それをレート制限と呼ぶ。"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene02",
+      "image_prompt": "1970s retro anime style, widescreen composition. A round stone chamber with a giant magical clock whose gears are labeled 'RATE LIMIT', 'RETRY', 'BACKOFF'. A witch with frizzy hair examines the gears with a wand-shaped magnifying glass while gears grind sparks. Copper and emerald tones, film grain, cel animation.",
+      "camera_motion": "pan_right",
+      "lines": [
+        {
+          "line_id": "line03",
+          "speaker": "hermione",
+          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "text": "ロンド、聞くのよ。レスポンスの『Retry-After』ヘッダーに従いなさい。サーバーが教えてくれるのを無視して叩くから、呪いが強くなるのよ。"
+        },
+        {
+          "line_id": "line04",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "だって急がないと、寮対抗の生成コンペで優勝できないんだもん!　僕のグリフィン画像が!"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene03",
+      "image_prompt": "1970s retro anime style, widescreen composition. An enchanted staircase spiraling upward with floating stone steps, each step glowing faintly and labeled with retry counts '1s, 2s, 4s, 8s'. A small wizard climbs upward while a ghostly hourglass floats beside him labeled 'EXPONENTIAL BACKOFF'. Midnight blue and gold palette, film grain.",
+      "camera_motion": "zoom_out",
+      "lines": [
+        {
+          "line_id": "line05",
+          "speaker": "snape",
+          "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
+          "text": "指数バックオフを習え。一度目は一秒、二度目は二秒、四秒、八秒。待つことは敗北ではない。無駄打ちこそが敗北だ。"
+        },
+        {
+          "line_id": "line06",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "待つのにもトークン……じゃなくて勇気が必要なんですね。"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene04",
+      "image_prompt": "1970s retro anime style, widescreen composition. A crowded owlery at dusk, hundreds of owls with scrolls tied to their legs all trying to fly through one narrow window labeled 'BURST LIMIT'. Feathers and scrolls raining down, a witch casting a barrier spell labeled 'QUEUE'. Warm amber and dusty rose tones, film grain, cel animation.",
+      "camera_motion": "zoom_in",
+      "lines": [
+        {
+          "line_id": "line07",
+          "speaker": "hermione",
+          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "text": "ほら見て。フクロウ全員が同時に飛ぶから窓が詰まるのよ。キューに入れて、順番に飛ばしなさい。並列リクエストは寮の規則違反だわ。"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene05",
+      "image_prompt": "1970s retro anime style, widescreen composition. The vault door now open, golden light pouring into the corridor. The three young wizards step through, the door's runes having changed to friendly green '200 OK'. A tired but smiling owl perches on the boy's shoulder holding a tiny scroll stamped 'REQUEST ACCEPTED'. Dawn light, hopeful palette, film grain, cel animation.",
+      "camera_motion": "zoom_out",
+      "lines": [
+        {
+          "line_id": "line08",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "開いた!　ステータス『200』だ!　ありがとう、諸君……僕のグリフィンが、ついに生まれる!"
+        },
+        {
+          "line_id": "line09",
+          "speaker": "snape",
+          "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
+          "text": "喜ぶのはまだ早い。次回の授業は『サブスクリプション改定』だ。心して臨め。"
+        }
+      ]
+    }
+  ]
+}

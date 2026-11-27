@@ -1,0 +1,119 @@
+{
+  "episode": "ep01",
+  "title": "第1話「地下牢のトークン節約術」",
+  "characters": {
+    "ron": { "name": "ロンド・クラウドリー", "voice_id": "j210dv0vWm7fCknyQpbA" },
+    "hermione": { "name": "ハーマイオニー・レイテンシー", "voice_id": "B8gJV1IhpuegLxdpXFOE" },
+    "snape": { "name": "スネイプ教授（SRE）", "voice_id": "Mv8AjrYZCBkdsmDHNwcB" }
+  },
+  "scenes": [
+    {
+      "scene_id": "scene01",
+      "image_prompt": "1970s retro anime style, widescreen composition. A dark stone dungeon classroom lit by floating candles. Young wizard students sit at desks stacked with glowing parchment scrolls, each scroll printed with the words 'TOKENS' and 'CREDITS'. A stern potions master points at a giant hourglass filled with tiny gold coins that represent API credits, coins visibly draining downward. Moody teal and amber color palette, film grain, cel animation style.",
+      "camera_motion": "zoom_in",
+      "lines": [
+        {
+          "line_id": "line01",
+          "speaker": "snape",
+          "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
+          "text": "静かにせよ。本日の授業は『トークン節約術』だ。一枚のプロンプトにも、銀行の金貨と同じ重さがあることを学ぶ。"
+        },
+        {
+          "line_id": "line02",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "先生、また今月のクレジットが溶けました。家族共有のプランなのに、兄たちが夜中に画像を千枚も生成していたんです。"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene02",
+      "image_prompt": "1970s retro anime style, widescreen composition. A wizard library where towering bookshelves are labeled 'CONTEXT WINDOW'. A clever witch with frizzy hair pulls a single slim scroll from an overstuffed shelf while a red-haired boy drowns under a waterfall of duplicate scrolls labeled 'REDUNDANT PROMPT'. Signpost reading 'LESS IS MORE'. Warm sepia and burgundy tones, film grain.",
+      "camera_motion": "pan_right",
+      "lines": [
+        {
+          "line_id": "line03",
+          "speaker": "hermione",
+          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "text": "ロンド、バカね。同じ質問を十回も投げるからトークンが溶けるのよ。まずはキャッシュを使いなさい。履歴の再送は無駄の始まりだわ。"
+        },
+        {
+          "line_id": "line04",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "キャッシュ？　魔法の壺か何かか？　僕たち家計が火をつけられそうなんだ、助けてくれ。"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene03",
+      "image_prompt": "1970s retro anime style, widescreen composition. A giant brass balance scale inside a candle-lit stone vault. On the left pan sit stacks of gold coins labeled 'INPUT TOKENS', on the right pan an enormous single coin labeled 'OUTPUT TOKENS' tilting the scale wildly. Cobwebs, a tiny owl accountant with a ledger looking shocked. Dramatic chiaroscuro lighting, cel animation.",
+      "camera_motion": "zoom_out",
+      "lines": [
+        {
+          "line_id": "line05",
+          "speaker": "hermione",
+          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "text": "見て。入力トークンは安いのに、出力トークンは十倍の金貨なの。長文を気ままに書かせるのが一番のお金溶かしなのよ。"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene04",
+      "image_prompt": "1970s retro anime style, widescreen composition. A potions class where students brew a bubbling green potion in a cauldron labeled 'MAX_TOKENS=4096'. Steam rises and forms the shape of a money bag that evaporates. A student's cauldron overflows with foam shaped like dollar signs while the professor crosses his arms disapprovingly. Retro pastel and jade palette, film grain.",
+      "camera_motion": "zoom_in",
+      "lines": [
+        {
+          "line_id": "line06",
+          "speaker": "snape",
+          "voice_id": "Mv8AjrYZCBkdsmDHNwcB",
+          "text": "ポッター的な諸君。max_tokens を四千に設定したまま寝るな。朝起きたら鴉紙幣が千枚、灰になっている。"
+        },
+        {
+          "line_id": "line07",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "わ、わかりました……。でも先生、うちの請求書の『杖代』って科目、なんですか？"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene05",
+      "image_prompt": "1970s retro anime style, widescreen composition. Nighttime dormitory with four-poster beds. Two boys huddle over a glowing crystal ball displaying scrolling code and a countdown timer labeled 'CONTEXT CACHE EXPIRES IN 4:59'. Moonlight through arched windows, a cat-shaped shadow sneaking past. Nostalgic blue and violet tones, film grain, cel animation.",
+      "camera_motion": "pan_right",
+      "lines": [
+        {
+          "line_id": "line08",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "見てくれよハーマイオニー。この『キャッシュ有効期限』ってやつ、五分で消えるんだ。魔法界でいちばん儚いのは生き別れの母じゃなくてセッションだよ。"
+        },
+        {
+          "line_id": "line09",
+          "speaker": "hermione",
+          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "text": "だから夜中の無駄遣いが止まらないのよ。明日、寮長権限で全員のレート制限をかけ直すわ。"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene06",
+      "image_prompt": "1970s retro anime style, widescreen composition. Dawn over the castle lake. The three young wizards sit on a stone pier, a giant ledger book titled 'TOKEN USAGE REPORT' open between them, golden sunrise reflecting on the water. An owl delivers a tiny scroll stamped 'SAVED 40%'. Hopeful orange and pink sky, film grain, cel animation style.",
+      "camera_motion": "zoom_out",
+      "lines": [
+        {
+          "line_id": "line10",
+          "speaker": "hermione",
+          "voice_id": "B8gJV1IhpuegLxdpXFOE",
+          "text": "これで今月は四割の節約。プロンプトの書き方ひとつで、錬金術より稼げるというわけ。"
+        },
+        {
+          "line_id": "line11",
+          "speaker": "ron",
+          "voice_id": "j210dv0vWm7fCknyQpbA",
+          "text": "へへっ。次はその節約術で、僕の分の画像生成クレジットも賄ってくれよな。"
+        }
+      ]
+    }
+  ]
+}
