@@ -39,7 +39,8 @@
           "duration_sec": 9.64,
           "emotion": "[exasperated][whiny]"
         }
-      ]
+      ],
+      "image_file": "assets/images/ep01_scene01.png"
     },
     {
       "scene_id": "scene02",
@@ -64,7 +65,8 @@
           "duration_sec": 6.58,
           "emotion": "[panicked][pleading]"
         }
-      ]
+      ],
+      "image_file": "assets/images/ep01_scene02.png"
     },
     {
       "scene_id": "scene03",
@@ -80,7 +82,8 @@
           "duration_sec": 8.54,
           "emotion": "[matter_of_fact][sharp]"
         }
-      ]
+      ],
+      "image_file": "assets/images/ep01_scene03.png"
     },
     {
       "scene_id": "scene04",
@@ -105,7 +108,8 @@
           "duration_sec": 7.13,
           "emotion": "[nervous][sheepish]"
         }
-      ]
+      ],
+      "image_file": "assets/images/ep01_scene04.png"
     },
     {
       "scene_id": "scene05",
@@ -130,7 +134,8 @@
           "duration_sec": 7.13,
           "emotion": "[resolute][firm]"
         }
-      ]
+      ],
+      "image_file": "assets/images/ep01_scene05.png"
     },
     {
       "scene_id": "scene06",

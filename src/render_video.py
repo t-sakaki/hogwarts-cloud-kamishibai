@@ -171,12 +171,15 @@ def main() -> int:
 
     for idx, scene in enumerate(data.get("scenes", []), start=1):
         scene_id = scene["scene_id"]
-        image = ROOT / scene["image_file"]
+        image = ROOT / scene["image_file"] if scene.get("image_file") else None
         audio_files = [ROOT / l["audio_file"] for l in scene.get("lines", []) if l.get("audio_file")]
-        missing = [p for p in [image, *audio_files] if not p.exists()]
+        if image is None or not image.exists():
+            print(f"[WARN] {scene_id}: 画像がないためスキップします ({scene.get('image_file')})", file=sys.stderr)
+            continue
+        missing = [p for p in audio_files if not p.exists()]
         if missing:
-            print(f"[ERROR] {scene_id}: 素材が不足しています: {missing}", file=sys.stderr)
-            return 1
+            print(f"[WARN] {scene_id}: 素材が不足のためスキップします: {missing}", file=sys.stderr)
+            continue
 
         # セリフ音声を GAP 付きで連結するため、無音 mp3 を挟む
         padded: list[Path] = []
@@ -226,9 +229,12 @@ def main() -> int:
     build_ass(data, offsets, durations, ass_path)
     final = OUTPUT_DIR / f"{episode}.mp4"
     font_arg = f":fontsdir={FONT_DIR.as_posix()}" if FONT_DIR.exists() else ""
+    # filtergraph 内では ':' をエスケープしないとパス区切りと衝突する
+    esc = lambda s: s.replace("\\", "/").replace(":", "\\:")
+    vf = f"subtitles='{esc(str(ass_path))}':fontsdir='{esc(str(FONT_DIR))}'" if FONT_DIR.exists() else f"subtitles='{esc(str(ass_path))}'"
     run([
         ffmpeg, "-y", "-i", str(raw),
-        "-vf", f"subtitles={ass_path.as_posix()}{font_arg}",
+        "-vf", vf,
         "-c:v", "libx264", "-preset", "medium", "-crf", "18",
         "-c:a", "copy", str(final),
     ])
